@@ -1,0 +1,80 @@
+﻿MOONLIGHTER TRAINER v1.0.0
+INSTALLATION INSTRUCTIONS
+
+1. BACK UP YOUR SAVE
+Back up your Moonlighter save files before installing.
+
+2. LOCATE MOONLIGHTER
+In Steam:
+Library > Moonlighter > Properties > Installed Files
+Select Browse.
+
+3. INSTALL BEPINEX
+Install the Windows x64 version of BepInEx 5.4.23.6
+from the official BepInEx distribution.
+
+Extract it into the Moonlighter installation directory.
+Launch Moonlighter once and then close it.
+
+4. INSTALL THE PLUGIN
+Copy the included Plugin\MoonlighterMod.dll into:
+
+Moonlighter\BepInEx\plugins\
+
+Remove older copies of this trainer plugin first.
+
+5. START THE TRAINER
+Run MoonlighterTrainer.exe.
+
+Select Launch game, or launch Moonlighter normally.
+Load a save and wait for authentication.
+
+6. USE THE TRAINER
+Use the desktop tabs to modify player statistics,
+currency, luck and loot.
+
+Press F3 in Moonlighter to open the in-game menu.
+Both interfaces share the same trainer state.
+
+7. DISABLE MODIFICATIONS
+Select Disable all modifiers before returning to
+normal gameplay.
+
+Previously added gold will not be removed.
+
+8. UNINSTALL
+Close Moonlighter and the desktop trainer.
+Remove MoonlighterMod.dll from BepInEx\plugins.
+Delete the desktop trainer files if desired.
+
+Other BepInEx plugins can remain installed.
+
+9. TROUBLESHOOTING
+If the trainer cannot connect:
+- Verify Moonlighter is running.
+- Verify the plugin is installed.
+- Load an active save.
+- Check BepInEx\LogOutput.log.
+- Restart both applications if necessary.
+
+Expected server log:
+[TCP] Authenticated TCP server build 4
+[TCP] Listening on 127.0.0.1:47821
+[TCP] Client authenticated successfully
+
+Only one desktop connection is supported at a time.
+
+LOCAL FILES
+%LOCALAPPDATA%\MoonlighterTrainer\preferences.json
+%LOCALAPPDATA%\MoonlighterTrainer\session.token
+
+Do not share the session token.
+
+SECURITY
+Communication is restricted to local TCP loopback.
+Authentication uses a randomly generated session token.
+This does not protect against malicious software running
+under the same Windows account.
+
+The executable is unsigned and may trigger a Windows
+reputation warning. Verify the file before running it.

@@ -1,0 +1,55 @@
+﻿MOONLIGHTER TRAINER
+CHANGELOG
+
+v1.0.0 - December 30, 2026
+- Published self-contained Windows x64 executable.
+- Added custom treasure chest application icon.
+- Completed final standalone release validation.
+- Passed all 30 final release tests.
+
+v0.6.1
+- Added automatic Moonlighter process detection.
+- Added Steam launch button.
+- Added persistent desktop preferences.
+- Added window position and size restoration.
+- Added connection and authentication diagnostics.
+- Passed 48 validation tests.
+
+v0.6.0
+- Added random session-token authentication.
+- Added authentication rejection tests.
+- Verified token cleanup and reconnection.
+- Passed 11 authentication validation tests.
+
+v0.5.1
+- Replaced scrolling interface with tabbed dashboard.
+- Fixed invisible modifier controls.
+- Improved polling and command synchronization.
+- Passed 45 desktop validation tests.
+
+v0.5.0
+- Introduced Windows Forms desktop trainer.
+- Added asynchronous communication and live statistics.
+
+v0.4.1
+- Replaced unsupported managed named pipes with TCP.
+- Added external runtime control.
+- Passed 11 TCP communication tests.
+
+v0.3.0
+- Added in-game trainer interface.
+- Added loot probability and quantity diagnostics.
+- Added persistent room-to-room modifiers.
+- Passed 47 runtime validation tests.
+
+v0.2.0
+- Added luck and loot multipliers.
+- Added health and currency modifiers.
+
+v0.1.x
+- Initial BepInEx plugin.
+- Player discovery and runtime diagnostics.
+
+VALIDATION SUMMARY
+192 cumulative successful tests across validated milestones.
+30 of 30 final release tests passed.
